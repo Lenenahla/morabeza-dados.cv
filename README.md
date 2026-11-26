@@ -36,3 +36,5 @@ python -m morabeza.resumo data/vendas_amostra.csv
 
 Formando: Marlene (Lene Angel)
 Ilha Preferida: Santiago
+
+Ilha 2: Santo Antão
